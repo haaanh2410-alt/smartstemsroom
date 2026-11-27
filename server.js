@@ -370,7 +370,7 @@ res.writeHead(200, {
 return res.end(csvContent);
 }
 // Phục vụ giao diện React (thư mục dist)
-const distDir = path.join(__dirname, "../dist");
+const distDir = __dirname;
 let filePath = path.join(distDir, pathname === "/" ? "index.html" : pathname);
 if (!fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
 filePath = path.join(distDir, "index.html");
